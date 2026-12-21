@@ -1,1 +1,3 @@
 # Ear-voice-amplification-chip
+
+## Ongoing project ...
